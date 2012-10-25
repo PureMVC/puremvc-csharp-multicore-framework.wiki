@@ -8,7 +8,7 @@ Unit tests are included for VS2005 using NUnit Lite, and in the new style for VS
 * [Overview Presentation](http://puremvc.tv/#P100)
 
 ## Status
-Production - [Version 3.1](https://github.com/PureMVC/puremvc-csharp-multicore-framework/blob/master/VERSION)
+Production - [Version 1.0](https://github.com/PureMVC/puremvc-csharp-multicore-framework/blob/master/VERSION)
 
 ## Platforms / Technologies
 * [C#](http://en.wikipedia.org/wiki/C_Sharp_(programming_language\))
