@@ -13,7 +13,7 @@ Unit tests are included for VS2005 using NUnit Lite, and in the new style for VS
 Legacy - [Version 1.1](https://github.com/PureMVC/puremvc-csharp-multicore-framework/blob/master/VERSION)
 
 ## Platforms / Technologies
-* [C#](http://en.wikipedia.org/wiki/C_Sharp_(programming_language\))
+* [C#](http://en.wikipedia.org/wiki/C_Sharp_\(programming_language\))
 * Microsoft .NET Framework 2.0, 3.0, 3.5
 * Microsoft  WPF 3.0, 4.0
 * Microsoft .NET Compact Framework 2.0, 3.0, 3.5
